@@ -8,3 +8,4 @@ This wiki serves as a living document for lab members to document technical proc
 New lab members should start by reviewing the following pages to familiarize oneself with our lab's computational resources and experiment workflows
 - [Getting Started with the HPC](https://github.com/Soundbendor/docs/wiki/Using-the-HPC)
 - [Using Zotero](https://github.com/Soundbendor/docs/wiki/Zotero-Best-Practices)
+- [Requesting papers, datasets and models (`sb-request`)](sb-request.md)
