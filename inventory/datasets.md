@@ -4,7 +4,7 @@ Datasets the lab keeps in one shared, read-only collection, grouped by topic. Th
 
 **Access:** *Open license* means the dataset's own license allows reuse with attribution or similar terms. *Research terms* means non-commercial, request-based or per-item terms, so read the source's terms before use. *Internal only* means the lab holds it under terms that do not allow sharing.
 
-113 datasets in 12 categories.
+112 datasets in 12 categories.
 
 Contents: [Audio and text (captions)](#audio-and-text-captions) · [Emotion](#emotion) · [Environmental sound and bioacoustics](#environmental-sound-and-bioacoustics) · [Images](#images) · [Lexicons](#lexicons) · [Music](#music) · [Noise](#noise) · [Singing](#singing) · [Speech](#speech) · [Symbolic music](#symbolic-music) · [Text](#text) · [Timbre and instruments](#timbre-and-instruments)
 
@@ -41,7 +41,6 @@ Contents: [Audio and text (captions)](#audio-and-text-captions) · [Emotion](#em
 | NY Phil Performance History | Every New York Philharmonic program from 1842 on: 15,083 programs, 77k work performances, with conductors and soloists. | 15,083 programs | JSON | CC0 1.0 | Open license | [link](https://github.com/nyphilarchive/PerformanceHistory) |
 | PMEmo 2019 | 794 popular-song chorus clips with static and dynamic valence/arousal annotations for 767 songs, EDA signals, comments, lyrics and acoustic features. | 794 clips, 1.5 GB | MP3, CSV, LRC | Research use, see release README | Research terms | [link](https://doi.org/10.1145/3206025.3206037 (Zhang et al., ICMR 2018)) |
 | SiTunes | Situational music recommendation dataset, held as music information tables. |  | CSV | Not recorded: check the source | Research terms | Fan et al., SiTunes |
-| SONATA | Multimodal classical-music corpus combining program notes, audio, scores and reference texts, in progress. |  | Markdown, CSV, audio, MIDI, MusicXML | Per file | Internal only | Lab-built collection from public archives |
 
 ## Environmental sound and bioacoustics
 
