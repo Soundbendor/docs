@@ -7,6 +7,8 @@ The lab keeps one shared, checked copy of its papers, datasets and pretrained mo
 - **Drop** PDFs into `soundbendor/library/intake/<your-ONID>/` (swept once a day), or unorganized data into `soundbendor/datasets/intake/`.
 - **Read** papers on the share, or in the lab's private [Zotero group](https://github.com/Soundbendor/docs/wiki/Zotero-Best-Practices), which includes the PDFs and needs no VPN.
 
+- **Browse** what the lab holds: [datasets](inventory/datasets.md) and [models](inventory/models.md).
+
 # About this Wiki
 This wiki serves as a living document for lab members to document technical processes, research workflows, model troubleshooting and other information which may be of use to the lab.
 
