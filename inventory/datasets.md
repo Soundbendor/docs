@@ -6,7 +6,7 @@ Datasets the lab keeps in one shared, read-only collection, grouped by topic. Th
 
 **Access:** *Open license* means the dataset's own license allows reuse with attribution or similar terms. *Research terms* means non-commercial, request-based or per-item terms, so read the source's terms before use. *Internal only* means the lab holds it under terms that do not allow sharing.
 
-133 datasets in 12 categories.
+140 datasets in 12 categories.
 
 Contents: [Audio and text (captions)](#audio-and-text-captions) · [Emotion](#emotion) · [Environmental sound and bioacoustics](#environmental-sound-and-bioacoustics) · [Images](#images) · [Lexicons](#lexicons) · [Music](#music) · [Noise](#noise) · [Singing](#singing) · [Speech](#speech) · [Symbolic music](#symbolic-music) · [Text](#text) · [Timbre and instruments](#timbre-and-instruments)
 
@@ -42,6 +42,7 @@ Contents: [Audio and text (captions)](#audio-and-text-captions) · [Emotion](#em
 | Last.fm emotion dataset (ISMIR 2012) | Tags, labeled song lists and audio previews for classifying music into Angry, Happy and Relaxed moods. | 9,006 files, 3.3 GB | MP3, text | Audio, text | Not recorded: check the source | Research terms | Evaluation of Musical Features for Emotion Classification, ISMIR 2012 |
 | Memo2496 | Music emotion recognition dataset with valence/arousal annotations, features and raw music data. | 2,496 tracks, 21 GB | Audio, CSV | Audio | Not recorded: check the source | Research terms | Memo2496 music emotion dataset |
 | MER-Discourse | Raw social-media discussion data about songs (YouTube, Reddit, Twitter, SoundCloud) linked to music emotion datasets, with tweet tables. |  | BSON, CSV | Text | Platform terms apply; not shared outside the lab | Internal only | Beery and Donnelly 2024, https://doi.org/10.1007/978-3-031-44260-5_6 |
+| MER-Lyrics | Lyrics for 22,821 songs of the Music Discourse corpus (AMG1608, DEAM, PMEmo, Deezer), plus a musiXmatch bag-of-words table. Copyrighted text; tables only are shareable. | 151 MB | Text, Parquet, CSV | Text, Tabular | Copyrighted; internal research only | Internal only | Music Discourse corpus; lyrics from Genius and musiXmatch |
 | MER500 | Hindi film songs in five emotion classes (Devotional, Happy, Party, Romantic, Sad), about 10 s clips. | 494 clips | WAV, MP3 | Audio | Not stated | Research terms | [link](https://www.kaggle.com/datasets/makvel/mer500 (Makarand Velankar)) |
 | MERGE | Music emotion recognition dataset in audio, lyrics and bimodal versions, each in balanced and complete variants. |  | MP3, TXT, CSV | Audio, text | Not recorded: check the source | Research terms | Louro et al., MERGE bimodal dataset, 2024 |
 | MoodyLyrics | Song lyrics labeled Happy, Angry, Sad or Relaxed from affect lexicons (about 2,600 songs in the balanced set), with positive/negative and 4-quadrant (Last.fm tags, 2,000 songs) variants. | 3 variants | XLSX, CSV | Text | Not stated | Research terms | [link](https://softeng.polito.it/erion/ (Çano and Morisio 2017)) |
@@ -69,6 +70,7 @@ Contents: [Audio and text (captions)](#audio-and-text-captions) · [Emotion](#em
 | FSD50K | Open Freesound-based sound event dataset: 40,966 development and 10,231 evaluation clips labeled with 200 AudioSet classes. | 51k clips, 200 classes | WAV, CSV | Audio | CC BY 4.0 (per-clip CC licenses in metadata) | Open license | [link](https://zenodo.org/records/4060432 (v1.0)) |
 | HumBugDB | 9,295 mosquito wingbeat and background recordings with metadata. | 9,295 recordings | WAV, CSV | Audio | CC BY 4.0 | Open license | [link](https://zenodo.org/records/4904800 (v0.0.1)) |
 | InsectSet459 | 26,298 recordings of 459 species of crickets, grasshoppers, katydids and cicadas with train, validation and test splits. | 26,298 recordings, 151 GB | MP3, WAV | Audio | CC BY 4.0 | Open license | [link](https://zenodo.org/records/18554693 (v1.1)) |
+| LabSounds (birds) | Bird song recordings (65 clips in the manifest) from the British Library collection, via Wikimedia Commons. | 12 MB | OGG, CSV | Audio | Per file (see manifest) | Research terms | [link](https://commons.wikimedia.org/ (British Library)) |
 | ML4BL zebra finch | 887 zebra finch song recordings with similarity judgments and pickled data files. | 887 recordings | WAV, CSV, pickle | Audio | CC BY 4.0 | Open license | [link](https://zenodo.org/records/5545872 (v1.0)) |
 | PNW dawn chorus | 1,575 dawn-chorus soundscapes from California, Oregon and Washington with wild-bird annotations. | 1,575 recordings | WAV, TSV | Audio | CC BY 4.0 | Open license | [link](https://zenodo.org/records/10252138 (v1_4)) |
 | TAU Urban Acoustic Scenes 2019 Openset | Ten-second urban acoustic scene clips: 14,400 development, 7,200 evaluation and 1,200 leaderboard. | 22,800 clips | WAV | Audio | Tampere University license: non-commercial research and education | Research terms | DCASE 2019 Task 1C, Tampere University (Zenodo) |
@@ -114,9 +116,11 @@ Contents: [Audio and text (captions)](#audio-and-text-captions) · [Emotion](#em
 | Expert-Novice Piano Evaluations | Amateur piano recordings (83) with alignments, rated by expert instructors and novice raters, with written comments and player skill levels. For computer-aided feedback. | 83 recordings, 803 evaluations | WAV, CSV | Audio | CC BY-NC-SA 4.0 | Research terms | [link](https://zenodo.org/records/8392772 (Jiang, ISMIR 2023)) |
 | FMA small + metadata | 8,000 thirty-second clips in 8 balanced genres, with metadata for the full 106k-track Free Music Archive. | 8,000 clips | MP3, CSV | Audio | Metadata CC BY 4.0, audio per-track Creative Commons | Research terms | [link](https://github.com/mdeff/fma (Defferrard et al., ISMIR 2017)) |
 | MagnaTagATune | 25,863 clips of 29 s with 188 binary tags. | 25,863 clips | MP3, CSV | Audio | CC BY-NC-SA | Research terms | [link](https://mirg.city.ac.uk/codeapps/the-magnatagatune-dataset (Law et al., ISMIR 2009)) |
+| Mellodee-DB | Two-part melody database (ISMIR 2004 DB and a personal DB), 131 files. Source and terms not yet recorded. | 131 files, 78 MB | Not recorded | Audio, Symbolic | Not recorded | Research terms | Not recorded |
 | Melody Extraction (ADC2004 and MIREX05) | Melody-extraction evaluation excerpts with frame-level reference melodies, from the ISMIR 2004 contest and MIREX 2005. | 33 excerpts | WAV, TXT | Audio | Not recorded: check the source | Research terms | ISMIR 2004 Audio Description Contest (Gomez et al.), https://www.ee.columbia.edu/~dpwe/LabROSA/projects/melody/ |
 | MUSDB18 7-second excerpts | 7 s excerpts of the 144 MUSDB18 tracks, each with six stems (mixture, vocals, drums, bass, other, accompaniment). | 144 tracks, 864 WAVs | WAV | Audio | CC BY 4.0 (Zenodo record) | Open license | [link](https://zenodo.org/records/3270814) |
 | PianoVAM | Piano performances by Advanced, Intermediate and Beginner pianists (107 daily-practice performances) with synchronized audio, video, hand skeleton, MIDI and fingering labels. | 51 GB | WAV, MP4, MIDI, TSV, JSON | Audio, Video, MIDI, Hand pose, Fingering | CC BY-NC 4.0 (HF card; Zenodo says CC BY 4.0) | Research terms | [link](https://huggingface.co/datasets/PianoVAM/PianoVAM_v1 (Zenodo 17811429)) |
+| RWC-MDB-I-notes | Note-level index of RWC-MDB-I: a time span in each original WAV for every note. No audio copied. | 12 MB | CSV | Tabular, Symbolic (index) | RWC terms (same as RWC-MDB-I) | Research terms | RWC-MDB-I (Goto et al.) |
 
 ## Noise
 
@@ -146,6 +150,7 @@ Contents: [Audio and text (captions)](#audio-and-text-captions) · [Emotion](#em
 
 | Dataset | Description | Size | Format | Modalities | License | Access | Source |
 |---|---|---|---|---|---|---|---|
+| Aria-MIDI | Transcribed solo-piano MIDI from public recordings with composer, genre and performer metadata. | 1,142,478 MIDI (README lists 1,186,253) | MIDI, JSON | Symbolic | CC BY-NC-SA 4.0 | Research terms | [link](https://huggingface.co/datasets/loubb/aria-midi) |
 | ASAP | 222 scores and 1,068 performances of piano music (92 hours) with beat, downbeat, time and key annotations, as MIDI and MusicXML. Audio comes from MAESTRO. | 1,302 MIDI files | MIDI, MusicXML, JSON | Symbolic | CC BY-NC-SA 4.0 (repo; Zenodo says CC BY 4.0) | Research terms | [link](https://github.com/fosfrancesco/asap-dataset (Foscarin et al. 2020)) |
 | ATEPP | About 1,000 hours of automatically transcribed expressive piano performances by 49 pianists across 25 composers, with scores for part of the set and YouTube links. | 11,677 tracks | MIDI, MusicXML, CSV | Symbolic | CC BY 4.0 | Open license | [link](https://zenodo.org/records/7182820 (Zhang et al. 2022)) |
 | AugmentedNet | Source code, corrected Roman numeral annotations and processed data (hdf5) of the AugmentedNet RN network. The original source corpora are not in this copy (empty submodule folders). | 49 MB | PY, MXL, TSV, HDF5 | Symbolic | MIT | Open license | [link](https://github.com/napulen/AugmentedNet (Nápoles López et al. 2021)) |
@@ -161,6 +166,7 @@ Contents: [Audio and text (captions)](#audio-and-text-captions) · [Emotion](#em
 | KernScores (selection) | 530 Humdrum kern files of Haydn, Mozart, Beethoven, Bach, Vivaldi and others. | 530 files | Humdrum kern | Symbolic | Free for research and education, no open license stated | Research terms | [link](https://github.com/musedata and https://github.com/craigsapp) |
 | Lakh MIDI clean_midi | 17,256 MIDI files of 2,199 artists, named by artist and song. | 17,256 files | MIDI | Symbolic | CC BY 4.0 (dataset) | Open license | [link](https://colinraffel.com/projects/lmd/ (Raffel 2016)) |
 | MAESTRO (v3.0.0 MIDI, v2.0.0 audio + MIDI) | About 200 hours of piano performances recorded on Disklavier pianos, as MIDI in v3.0.0 and as audio with aligned MIDI in v2.0.0. | ~1,280 performances, ~200 h | MIDI, WAV, CSV, JSON | Symbolic, audio | CC BY-NC-SA 4.0 | Research terms | [link](https://magenta.tensorflow.org/datasets/maestro (Hawthorne et al. 2019)) |
+| MAJEPPA | Amateur and mixed-skill piano performances from YouTube, paired with scores and labeled by expertise and recording context. | 5,657 MIDI (4,672 performances, 985 scores) | MIDI, Parquet, CSV | Symbolic | Other (mixed; see README) | Research terms | [link](https://huggingface.co/datasets/kkwsts/MAJEPPA-Dataset) |
 | MAPS | MIDI Aligned Piano Sounds: piano audio (isolated notes, chords, pieces) from nine software and Disklavier setups, with aligned MIDI and note annotations. | 107,973 files, 51 GB | WAV, MIDI, TXT | Audio, Symbolic | CC BY-NC-SA 2.0 | Open license | [link](https://zenodo.org/records/18160555 (Emiya et al.)) |
 | NES-MDB (MIDI) | 5,278 MIDI files of Nintendo Entertainment System game music with train/validation/test splits. | 5,278 files | MIDI | Symbolic | Not recorded: check the source | Research terms | Donahue et al., NES Music Database, 2018 |
 | OpenEWLD | 502 public-domain lead sheets (melody, chords, lyrics) extracted from the Enhanced Wikifonia Leadsheet Dataset. | 502 lead sheets | MusicXML, TXT, CSV | Symbolic, text | Scores public domain, code MIT, Discogs metadata CC0, SecondHandSongs metadata CC BY-NC 3.0 | Research terms | [link](https://github.com/00sapo/OpenEWLD (Simonetta et al.)) |
@@ -181,6 +187,7 @@ Contents: [Audio and text (captions)](#audio-and-text-captions) · [Emotion](#em
 | Dataset | Description | Size | Format | Modalities | License | Access | Source |
 |---|---|---|---|---|---|---|---|
 | EmoLit | 200,000 literary passages with multi-label emotion annotations (160,000 train, 20,000 validation, 20,000 test) plus 727 gold-standard rows. | 200k passages | TSV | Text | CC BY-SA 4.0 | Open license | Rei et al., EmoLit |
+| MoodyCorpus | Song lyrics from Million Song Dataset songs: about 90 million tokens, non-English removed, tokenized. | 492 MB | Text | Text | Not stated in README | Research terms | [link](https://labrosa.ee.columbia.edu/millionsong/) |
 | SemEval-2016 Stance | Tweets labeled with target, stance (favor, against, none) and sentiment: 2,914 train and 1,956 test. | 4,870 tweets | CSV | Text | Research use, tweet text subject to Twitter terms | Research terms | Mohammad et al., SemEval-2016 Task 6 |
 
 ## Timbre and instruments
