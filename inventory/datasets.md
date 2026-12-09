@@ -6,7 +6,7 @@ Datasets the lab keeps in one shared, read-only collection, grouped by topic. Th
 
 **Access:** *Open license* means the dataset's own license allows reuse with attribution or similar terms. *Research terms* means non-commercial, request-based or per-item terms, so read the source's terms before use. *Internal only* means the lab holds it under terms that do not allow sharing.
 
-147 datasets in 12 categories.
+148 datasets in 12 categories.
 
 Contents: [Audio and text (captions)](#audio-and-text-captions) · [Emotion](#emotion) · [Environmental sound and bioacoustics](#environmental-sound-and-bioacoustics) · [Images](#images) · [Lexicons](#lexicons) · [Music](#music) · [Noise](#noise) · [Singing](#singing) · [Speech](#speech) · [Symbolic music](#symbolic-music) · [Text](#text) · [Timbre and instruments](#timbre-and-instruments)
 
@@ -123,6 +123,7 @@ Contents: [Audio and text (captions)](#audio-and-text-captions) · [Emotion](#em
 | MusicNet | 330 classical recordings with over 1M note labels (onset, offset, instrument, metric position) and aligned MIDI. | 330 recordings, 11 GB | WAV, CSV, MIDI | Audio, Symbolic | CC BY 4.0 | Open license | [link](https://zenodo.org/records/5120004) |
 | PianoVAM | Piano performances by Advanced, Intermediate and Beginner pianists (107 daily-practice performances) with synchronized audio, video, hand skeleton, MIDI and fingering labels. | 51 GB | WAV, MP4, MIDI, TSV, JSON | Audio, Video, MIDI, Hand pose, Fingering | CC BY-NC 4.0 (HF card; Zenodo says CC BY 4.0) | Research terms | [link](https://huggingface.co/datasets/PianoVAM/PianoVAM_v1 (Zenodo 17811429)) |
 | RWC-MDB-I-notes | Note-level index of RWC-MDB-I: a time span in each original WAV for every note. No audio copied. | 12 MB | CSV | Tabular, Symbolic (index) | RWC terms (same as RWC-MDB-I) | Research terms | RWC-MDB-I (Goto et al.) |
+| URMP | 44 multi-track chamber pieces (duets to quintets) with synchronized audio, video, scores and note-level annotations. | 12 GB | WAV, MP4, MIDI, PDF, TXT | Audio, Video, Symbolic, Annotations | CC0 1.0 (Dryad) | Open license | [link](https://datadryad.org/dataset/doi:10.5061/dryad.ng3r749) |
 
 ## Noise
 
