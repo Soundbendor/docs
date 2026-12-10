@@ -6,7 +6,7 @@ Datasets the lab keeps in one shared, read-only collection, grouped by topic. Th
 
 **Access:** *Open license* means the dataset's own license allows reuse with attribution or similar terms. *Research terms* means non-commercial, request-based or per-item terms, so read the source's terms before use. *Internal only* means the lab holds it under terms that do not allow sharing.
 
-148 datasets in 12 categories.
+149 datasets in 12 categories.
 
 Contents: [Audio and text (captions)](#audio-and-text-captions) · [Emotion](#emotion) · [Environmental sound and bioacoustics](#environmental-sound-and-bioacoustics) · [Images](#images) · [Lexicons](#lexicons) · [Music](#music) · [Noise](#noise) · [Singing](#singing) · [Speech](#speech) · [Symbolic music](#symbolic-music) · [Text](#text) · [Timbre and instruments](#timbre-and-instruments)
 
@@ -62,6 +62,7 @@ Contents: [Audio and text (captions)](#audio-and-text-captions) · [Emotion](#em
 | AudioSet | Google's labeled 10 s sound clips: about 22k balanced-training clips, strong labels, the 527-class ontology and VGGish embeddings for all splits. | ~22k clips, 527 classes | WAV, TFRecord, CSV | Audio | CC BY 4.0 (labels) | Open license | [link](https://research.google.com/audioset/) |
 | Bengalese Finch Song Syntax | 1,572 song recordings of Bengalese finches and white-rumped munias. | 1,572 recordings | WAV | Audio | CC0 | Open license | [link](https://zenodo.org/records/5022578 (DOI 10.5061/dryad.6pt8g)) |
 | Bird Song Metronomics | Data tables for a study of metronome-like timing in bird song (no audio). |  | XLS, CSV | Tabular | CC BY 4.0 | Open license | [link](https://zenodo.org/records/17842767) |
+| BirdSet XCM | Bird song recordings from Xeno-canto (89,798 in the card; 89,795 on disk), 409 classes, for bird classification. | 89 GB | OGG, Parquet | Audio | CC BY-NC 4.0 (HF card); recordings keep their Xeno-canto licenses | Research terms | [link](https://huggingface.co/datasets/DBD-research-group/BirdSet) |
 | BirdVox-DCASE-20k | 20,000 ten-second clips for bird/no-bird detection (audio only, labels are published with the DCASE 2018 task). | 20,000 clips | WAV | Audio | CC BY 4.0 | Open license | [link](https://zenodo.org/records/1208080) |
 | BirdVox-full-night | Six full-night recordings with annotations of nocturnal flight calls. | 6 recordings | FLAC, CSV | Audio | CC BY 4.0 | Open license | [link](https://zenodo.org/records/1205569 (v3.0)) |
 | Canary M1 2016 spring | 459 labeled songs of one domestic canary with syllable annotations. | 459 songs | WAV, CSV | Audio | CC BY 4.0 | Open license | [link](https://zenodo.org/records/6521932 (v0.0.2)) |
