@@ -4,7 +4,7 @@ Pretrained models the lab keeps in one shared, read-only collection, grouped by 
 
 *Gated* models need acceptance of the publisher's terms. They are kept for individual use under those terms and are not shared with the group.
 
-45 models. Jump to: [Audio models](#audio-models) · [Text models](#text-models) · [Vision and multimodal models](#vision-and-multimodal-models).
+58 models. Jump to: [Audio models](#audio-models) · [Text models](#text-models) · [Vision and multimodal models](#vision-and-multimodal-models).
 
 ## Audio models
 
@@ -66,13 +66,19 @@ Pretrained models the lab keeps in one shared, read-only collection, grouped by 
 
 ## Text models
 
-9 models.
+17 models.
 
 ### Text generation (language models)
 
 | Model | Task | Version | Size (GB) | License | Gated | Source |
 |---|---|---|---|---|---|---|
+| [allenai/Olmo-3.1-32B-Instruct](https://huggingface.co/allenai/Olmo-3.1-32B-Instruct) | text generation | `ac0587e4a774` | 64.5 | apache-2.0 | no | Hugging Face |
+| [deepseek-ai/DeepSeek-V4-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash) | text generation | `60d8d70770c6` | 159.63 | mit | no | Hugging Face |
 | [distilgpt2](https://huggingface.co/distilgpt2) | text generation | `2290a62682d0` | 0.36 | apache-2.0 | no | Hugging Face |
+| [ibm-granite/granite-4.0-h-small](https://huggingface.co/ibm-granite/granite-4.0-h-small) | text generation | `b8c0982bab7f` | 64.4 | apache-2.0 | no | Hugging Face |
+| [meta-llama/Llama-3.3-70B-Instruct](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) | text generation | `6f6073b42301` | 141.12 | Llama 3.3 Community | gated | Hugging Face |
+| [microsoft/phi-4](https://huggingface.co/microsoft/phi-4) | text generation | `2db69c1c3e91` | 29.3 | mit | no | Hugging Face |
+| [openai/gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b) | text generation | `b5c939de8f75` | 65.3 | apache-2.0 | no | Hugging Face |
 | [Qwen/Qwen2.5-14B-Instruct](https://huggingface.co/Qwen/Qwen2.5-14B-Instruct) | text generation | `cf98f3b3bbb4` | 29.55 | apache-2.0 | no | Hugging Face |
 | [Qwen/Qwen2.5-72B-Instruct-AWQ](https://huggingface.co/Qwen/Qwen2.5-72B-Instruct-AWQ) | text generation | `698703eae660` | 41.61 | qwen (Qwen license, research OK) | no | Hugging Face |
 | [Qwen/Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) | text generation | `a09a35458c70` | 15.24 | apache-2.0 | no | Hugging Face |
@@ -84,22 +90,28 @@ Pretrained models the lab keeps in one shared, read-only collection, grouped by 
 | [bert-base-chinese](https://huggingface.co/bert-base-chinese) | fill mask | `8f23c25b06e1` | 0.41 | apache-2.0 | no | Hugging Face |
 | [bert-base-uncased](https://huggingface.co/bert-base-uncased) | fill mask | `86b5e0934494` | 0.44 | apache-2.0 | no | Hugging Face |
 | [distilbert-base-uncased](https://huggingface.co/distilbert-base-uncased) | fill mask | `12040accade4` | 0.27 | apache-2.0 | no | Hugging Face |
+| [google/embeddinggemma-300m](https://huggingface.co/google/embeddinggemma-300m) | text embeddings | `57c266a740f5` | 1.27 | Gemma terms | gated | Hugging Face |
 | [oliverguhr/fullstop-punctuation-multilang-large](https://huggingface.co/oliverguhr/fullstop-punctuation-multilang-large) | token classification | `345e80adc07e` | 2.26 | mit | no | Hugging Face |
+| [sentence-transformers/all-mpnet-base-v2](https://huggingface.co/sentence-transformers/all-mpnet-base-v2) | text embeddings | `e8c3b32edf54` | 0.44 | apache-2.0 | no | Hugging Face |
 | [typeform/distilbert-base-uncased-mnli](https://huggingface.co/typeform/distilbert-base-uncased-mnli) | zero shot classification | `cfa538a0fddb` | 0.27 | unstated (see card) | no | Hugging Face |
 
 ## Vision and multimodal models
 
-7 models.
+11 models.
 
 ### Vision-language models
 
 | Model | Task | Version | Size (GB) | License | Gated | Source |
 |---|---|---|---|---|---|---|
+| [CohereLabs/command-a-plus-05-2026-w4a4](https://huggingface.co/CohereLabs/command-a-plus-05-2026-w4a4) | vision-language | `ebd2d72c0f9a` | 131.9 | apache-2.0 | no | Hugging Face |
 | [datalab-to/chandra-ocr-2](https://huggingface.co/datalab-to/chandra-ocr-2) | vision-language | `9f4aae71e1d6` | 10.61 | openrail (see LICENSE in repo) | no | Hugging Face |
+| [deepseek-ai/DeepSeek-OCR-2](https://huggingface.co/deepseek-ai/DeepSeek-OCR-2) | vision-language | `aaa02f381194` | 6.79 | apache-2.0 | no | Hugging Face |
 | [dots-studio/dots.ocr](https://huggingface.co/dots-studio/dots.ocr) | vision-language | `c0111ce6bc07` | 6.09 | mit | no | Hugging Face |
+| [google/gemma-4-31b-it](https://huggingface.co/google/gemma-4-31b-it) | vision-language | `842da3794eaa` | 62.6 | apache-2.0 | no | Hugging Face |
+| [meta-models/Muse-Glimmer-30B](https://huggingface.co/meta-models/Muse-Glimmer-30B) | vision-language | `1b461a261934` | 59.6 | apache-2.0 | no | Hugging Face |
+| [MiniMaxAI/MiniMax-M3.1-Flash](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash) | vision-language | `ce7f4df87d2e` | 252.4 | minimax-community (read terms) | no | Hugging Face |
 | [Qwen/Qwen2.5-VL-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct) | vision-language | `cc594898137f` | 16.60 | apache-2.0 | no | Hugging Face |
 | [Qwen/Qwen3.5-27B](https://huggingface.co/Qwen/Qwen3.5-27B) | vision-language | `81a287ca484a` | 55.59 | apache-2.0 | no | Hugging Face |
-| [Qwen/Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) | vision-language | `c20223623576` | 19.33 | apache-2.0 | no | Hugging Face |
 
 ### Image classification
 
@@ -107,3 +119,9 @@ Pretrained models the lab keeps in one shared, read-only collection, grouped by 
 |---|---|---|---|---|---|---|
 | [torchvision MobileNetV3-Small](https://pytorch.org/vision/stable/models/mobilenetv3.html) | image classification |  | 0.01 | BSD-3 | no | [torchvision](https://pytorch.org/vision/stable/models/mobilenetv3.html) |
 | [torchvision ResNet-18 IMAGENET1K_V1](https://pytorch.org/vision/stable/models/resnet.html) | image classification |  | 0.05 | BSD-3 | no | [torchvision](https://pytorch.org/vision/stable/models/resnet.html) |
+
+## Other models
+
+| Model | Task | Version | Size (GB) | License | Gated | Source |
+|---|---|---|---|---|---|---|
+| homr optical music recognition (segmentation, transformer, staff and number models; ONNX) |  |  | 0.37 | CC BY-SA 4.0 | no | github.com/liebharc/homr release onnx_checkpoints, commit a398473a |
