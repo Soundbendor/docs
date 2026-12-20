@@ -14,3 +14,5 @@ Programs and soundfonts installed once for the whole lab. This page lists what i
 | oemer | tool | 0.1.8 | optical music recognition from score images | MIT (PyPI metadata) | [PyPI](https://pypi.org/project/oemer/) |
 | panako | tool | 2.1 | audio fingerprinting robust to speed, pitch and tempo changes | AGPL-3.0 | [GitHub](https://github.com/JorenSix/Panako) |
 | vlm-ocr | env | 1 | Python environment for vision-language OCR models (torch, transformers, qwen-vl-utils) | BSD/Apache-2.0 (torch, transformers, qwen-vl-utils) | [PyPI](https://pypi.org/project/qwen-vl-utils/) |
+| vlm-ocr-deepseek | env | 3 | Python environment for the DeepSeek-OCR-2 model (transformers 4.46.3) | BSD/Apache-2.0 (torch, transformers 4.46.3) | [PyPI](https://pypi.org/project/transformers/) |
+| vlm-ocr-dots | env | 2 | Python environment for the dots.ocr document OCR model (transformers 4.51) | BSD/Apache-2.0 (torch, transformers) | [PyPI](https://pypi.org/project/transformers/) |
